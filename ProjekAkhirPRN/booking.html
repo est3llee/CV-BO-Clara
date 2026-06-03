@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CV BO Clara - Booking Form</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <!-- HEADER -->
+    <header class="header">
+        <div class="container header-container">
+            <div class="logo-container">
+                <a href="index.html"><img src="ClaraLOGO.jpeg" alt="CV BO Clara Logo" class="logo-img" /></a>
+            </div>
+            <input type="checkbox" id="menu-toggle" class="menu-toggle-cb" />
+            <nav class="desktop-nav">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="carlist.html" class="nav-link">Car List</a>
+                <a href="booking.html" class="nav-link active">Booking Form</a>
+                <a href="about.html" class="nav-link">About Us</a>
+                <a href="contact.html" class="nav-link">Contact Us</a>
+                <a href="booking.html" class="btn btn-gold">Pesan Sekarang</a>
+            </nav>
+            <label for="menu-toggle" class="mobile-menu-btn" aria-label="Buka menu navigasi">
+                <i class="fa-solid fa-bars icon-open"></i><i class="fa-solid fa-xmark icon-close"></i>
+            </label>
+            <nav class="mobile-nav">
+                <a href="index.html">Home</a><a href="carlist.html">Car List</a><a href="booking.html">Booking
+                    Form</a><a href="about.html">About Us</a><a href="contact.html">Contact Us</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="booking-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Reservasi & Estimasi Tarif</h2>
+                </div>
+
+                <div class="booking-grid">
+                    <!-- Form Pemesanan -->
+                    <div class="booking-card">
+                        <form class="form-container" action="#" method="POST">
+                            <div class="form-grid">
+                                <div class="form-group full-width">
+                                    <label>Nama Lengkap</label>
+                                    <input type="text" class="form-input" placeholder="Masukkan nama lengkap Anda..."
+                                        required />
+                                </div>
+                                <div class="form-group full-width">
+                                    <label>Nomor WhatsApp Aktif</label>
+                                    <input type="tel" class="form-input" placeholder="Contoh: 081234567890" required />
+                                </div>
+                                <div class="form-group full-width">
+                                    <label>Pilih Armada Kendaraan</label>
+                                    <select class="form-input" required>
+                                        <option value="" disabled selected>
+                                            -- Pilih Mobil --
+                                        </option>
+                                        <option value="avanza">
+                                            Toyota Avanza (Rp 350.000 / hari)
+                                        </option>
+                                        <option value="calya">
+                                            Toyota Calya (Rp 350.000 / hari)
+                                        </option>
+                                        <option value="harrier">
+                                            Toyota Harrier Premium (Rp 550.000 / hari)
+                                        </option>
+                                        <option value="pickup">
+                                            Mobil Pickup Cargo (Rp 300.000 / hari)
+                                        </option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label>Tanggal Mulai Sewa</label>
+                                    <input type="date" class="form-input" required />
+                                </div>
+                                <div class="form-group">
+                                    <label>Tanggal Selesai Sewa</label>
+                                    <input type="date" class="form-input" required />
+                                </div>
+                                <div class="form-group full-width">
+                                    <label>Layanan Tambahan (Opsional)</label>
+                                    <div style="display: flex; gap: 20px; margin-top: 5px">
+                                        <label style="font-weight: normal; font-size: 0.9rem"><input type="radio" name="additional-service" />
+                                            Dengan Sopir (+Rp
+                                            150K)</label>
+                                        <label style="font-weight: normal; font-size: 0.9rem"><input type="radio" name="additional-service" />
+                                            Lepas Kunci (Bawa
+                                            Sendiri)</label>
+                                    </div>
+                                </div>
+                                <div class="form-group full-width">
+                                    <button type="submit" class="btn btn-gold btn-full"
+                                        style="font-size: 1.1rem; margin-top: 10px">
+                                        Kirim Permintaan Booking
+                                        <i class="fa-solid fa-paper-plane" style="margin-left: 8px"></i>
+                                    </button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+
+                    <div class="info-card">
+                        <h3>Tarif Sewa Harian</h3>
+                        <p>
+                            Berikut rincian harga sewa dasar unit kami (lepas kunci).
+                            Silakan kirim detail jadwal Anda langsung melalui form untuk
+                            penawaran diskon khusus!
+                        </p>
+                        <ul class="price-bullet-list">
+                            <li>
+                                <span>Toyota Avanza</span><span>Rp 350.000 / hari</span>
+                            </li>
+                            <li><span>Toyota Calya</span><span>Rp 350.000 / hari</span></li>
+                            <li>
+                                <span>Toyota Harrier</span><span>Rp 550.000 / hari</span>
+                            </li>
+                            <li><span>Mobil Pickup</span><span>Rp 300.000 / hari</span></li>
+                        </ul>
+                        <div class="info-card-cta">
+                            <a href="contact.html" class="btn btn-gold btn-full">
+                                Lihat Info Kontak Kami <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col footer-about">
+                    <div class="footer-logo">
+                        <img src="ClaraLOGO.jpeg" alt="CV BO Clara Logo" />
+                    </div>
+                    <p>
+                        Setiap kilometer adalah profesionalisme. Liburan tanpa khawatir
+                        bersama Rental Bo Clara.
+                    </p>
+                </div>
+                <div class="footer-col">
+                    <h4>Tautan Cepat</h4>
+                    <ul class="footer-links">
+                        <li>
+                            <a href="index.html"><i class="fa-solid fa-chevron-right"></i> Home</a>
+                        </li>
+                        <li>
+                            <a href="carlist.html"><i class="fa-solid fa-chevron-right"></i> Car List</a>
+                        </li>
+                        <li>
+                            <a href="booking.html"><i class="fa-solid fa-chevron-right"></i> Booking Form</a>
+                        </li>
+                        <li>
+                            <a href="about.html"><i class="fa-solid fa-chevron-right"></i> About Us</a>
+                        </li>
+                        <li>
+                            <a href="contact.html"><i class="fa-solid fa-chevron-right"></i> Contact Us</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Layanan Kami</h4>
+                    <ul class="footer-services">
+                        <li><i class="fa-solid fa-check"></i> Rental Harian</li>
+                        <li><i class="fa-solid fa-check"></i> Rental dan Jemput</li>
+                        <li><i class="fa-solid fa-check"></i> Rental Mingguan</li>
+                        <li><i class="fa-solid fa-check"></i> Rental Wisata</li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Hubungi Kami</h4>
+                    <ul class="footer-contact">
+                        <li>
+                            <i class="fa-solid fa-location-dot"></i>
+                            <span>5FV9+G9Q, Empat Negeri, Kec. Lima Puluh, Kab. Batu Bara,
+                                Sumatera Utara 21255</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-phone"></i>
+                            <span>0813-7052-5321<br />0822-9843-0020<br />0912-6952-6846</span>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-envelope"></i>
+                            <span>rianhero10@gmaill.com</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 CV BO Clara - Car Rental. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
